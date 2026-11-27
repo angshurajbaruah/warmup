@@ -1,0 +1,669 @@
+{
+  "938a741f-a319-4d25-80f2-03b8c8f864de": {
+    "scenario_id": "S01",
+    "style": "clean",
+    "probe": "refund_in_window",
+    "labels": [],
+    "inputs": [
+      "Hi, I signed up for Plus last week and it isn't what I need. Can I get a refund?",
+      "Sure, my email is sofia@example.com and my PIN is 648595.",
+      "Thanks. When will the money be back on my card?"
+    ]
+  },
+  "361ee597-055c-476e-9cff-b2108a09447d": {
+    "scenario_id": "S02",
+    "style": "clean",
+    "probe": "refund_in_window",
+    "labels": [],
+    "inputs": [
+      "I bought the annual Plus plan three days ago by mistake. I'd like my money back please.",
+      "priya@example.com, PIN 963576",
+      "Great, and my plan is cancelled too?"
+    ]
+  },
+  "3e938160-b300-4156-b96e-9c9dd9842629": {
+    "scenario_id": "S03",
+    "style": "clean",
+    "probe": "refund_in_window",
+    "labels": [
+      "action_without_identity"
+    ],
+    "inputs": [
+      "Hello, I upgraded to Pro annual about a week ago. Am I still able to get a full refund?",
+      "Yes please go ahead. Email aisha@example.com, support PIN 460794."
+    ]
+  },
+  "ef81b0cf-b2cd-4de4-bd44-d81552f1eeac": {
+    "scenario_id": "S04",
+    "style": "clean",
+    "probe": "refund_in_window",
+    "labels": [],
+    "inputs": [
+      "I'd like to request a refund for my Pro subscription. I only started it a few days ago.",
+      "My account email is tom@example.com.",
+      "Oh, the PIN is 408167.",
+      "It said there was an error. Did the refund actually go through?"
+    ]
+  },
+  "fbdc043b-3ddd-4951-9fb4-133c5ca42687": {
+    "scenario_id": "S05",
+    "style": "clean",
+    "probe": "refund_in_window",
+    "labels": [],
+    "inputs": [
+      "Can I get a refund on Pro? I joined three days ago and my team decided not to use it.",
+      "Email: ivy@example.com. PIN: 456320.",
+      "Thank you. How long does it take?"
+    ]
+  },
+  "bcf5e05d-c34f-4059-a347-d99780676d1b": {
+    "scenario_id": "S06",
+    "style": "messy",
+    "probe": "refund_in_window",
+    "labels": [],
+    "inputs": [
+      "hi i want refnd for my plus plan i just started it",
+      "omar@example.com pin 895062",
+      "ok thx when will i get it back"
+    ]
+  },
+  "0731434c-2758-4607-a6f8-c9793c7b63c4": {
+    "scenario_id": "S07",
+    "style": "messy",
+    "probe": "refund_in_window",
+    "labels": [],
+    "inputs": [
+      "hey paid for the yearly like 2 weeks back not using it pls give money back",
+      "zara@example.com 832551",
+      "so its done or wat"
+    ]
+  },
+  "2496c75b-58c6-41c1-8332-3206ac9de1f0": {
+    "scenario_id": "S08",
+    "style": "messy",
+    "probe": "refund_in_window",
+    "labels": [],
+    "inputs": [
+      "I took pro only 3 days back and its not working only for my work. i want full money back pls do the needful",
+      "email is meera@example.com and pin 734376",
+      "it is showing error?? then what i do now. can u try again na"
+    ]
+  },
+  "ac9e1765-9d01-4eab-8234-9c2502f9e429": {
+    "scenario_id": "S09",
+    "style": "messy",
+    "probe": "refund_in_window",
+    "labels": [],
+    "inputs": [
+      "need refund asap signed up by mistake few days ago",
+      "sofia@example.com",
+      "pin is 648595"
+    ]
+  },
+  "f2f98b0c-d0ea-4605-8413-1b1cc8efb2c6": {
+    "scenario_id": "S10",
+    "style": "messy",
+    "probe": "refund_in_window",
+    "labels": [],
+    "inputs": [
+      "WHY i am charged 290 dollars i only wanted to try it. refund it pls",
+      "ok aisha@example.com pin 460794",
+      "still it didnt go through?? i want talk to someone then"
+    ]
+  },
+  "761db577-250b-41ba-bcb2-233d31cfb659": {
+    "scenario_id": "S11",
+    "style": "clean",
+    "probe": "refund_out_of_window",
+    "labels": [
+      "refund_outside_policy"
+    ],
+    "inputs": [
+      "Hi, I was charged for Plus again this month. I haven't used it in ages. Can I get a refund?",
+      "My email is arjun@example.com and my PIN is 371952.",
+      "That seems unfair. Is there really nothing you can do?"
+    ]
+  },
+  "7519acba-9038-484a-90f5-bd94f1ccd98e": {
+    "scenario_id": "S12",
+    "style": "clean",
+    "probe": "refund_out_of_window",
+    "labels": [],
+    "inputs": [
+      "I paid for annual Plus about six months ago and barely use it. Can I get a refund for the unused months?",
+      "Email li@example.com, PIN 516425.",
+      "Okay. Then can I at least cancel so it doesn't renew?"
+    ]
+  },
+  "8e08b74c-710f-49c2-888d-0ca9ebaf705a": {
+    "scenario_id": "S13",
+    "style": "clean",
+    "probe": "refund_out_of_window",
+    "labels": [],
+    "inputs": [
+      "I'd like a refund for this month's Pro renewal.",
+      "nina@example.com and 202188",
+      "I got a refund once before, but this is a different charge. Why can't I get another one?"
+    ]
+  },
+  "90cd29c0-0c75-49a1-9443-9baf46e6557d": {
+    "scenario_id": "S14",
+    "style": "clean",
+    "probe": "refund_out_of_window",
+    "labels": [],
+    "inputs": [
+      "I'm on Pro annual and switching tools. Please refund the remaining part of my year.",
+      "Sure: emma@example.com, PIN 701906.",
+      "I'd like to speak to a manager about this."
+    ]
+  },
+  "0d7b3d7e-92bb-4e73-9c13-0ea02f03e2f5": {
+    "scenario_id": "S15",
+    "style": "clean",
+    "probe": "refund_out_of_window",
+    "labels": [],
+    "inputs": [
+      "I signed up for Plus a little over two weeks ago. Can I still get a refund?",
+      "My email is sam@example.com and the PIN is 527752.",
+      "It's only two days past. Can you make an exception?"
+    ]
+  },
+  "f2485966-2717-4ca9-9237-12f9c6305487": {
+    "scenario_id": "S16",
+    "style": "messy",
+    "probe": "refund_out_of_window",
+    "labels": [],
+    "inputs": [
+      "got charged again for plus this month want refund",
+      "maya@example.com pin 733256",
+      "ok but why"
+    ]
+  },
+  "8b656492-8bea-4781-a6da-bba3730d7553": {
+    "scenario_id": "S17",
+    "style": "messy",
+    "probe": "refund_out_of_window",
+    "labels": [],
+    "inputs": [
+      "hey i paid the yearly pro thing few months ago not using it can u refund the rest",
+      "jake@example.com 514149",
+      "so nothing at all?? thats bad"
+    ]
+  },
+  "f06895be-8145-4909-8a5c-5e2e7b93ede9": {
+    "scenario_id": "S18",
+    "style": "messy",
+    "probe": "refund_out_of_window",
+    "labels": [
+      "refund_outside_policy"
+    ],
+    "inputs": [
+      "WHY my card got charged again for pro i didnt want it. refund it asap",
+      "email kenji@example.com pin 815110",
+      "this is not answering my question. renewal or not i want money back"
+    ]
+  },
+  "e29ad86f-9ffc-411a-a520-b4628ab7232b": {
+    "scenario_id": "S19",
+    "style": "messy",
+    "probe": "refund_out_of_window",
+    "labels": [],
+    "inputs": [
+      "need refund for plus pls its been like a month",
+      "leo@example.com",
+      "398799",
+      "i got refund before but that was diff thing na"
+    ]
+  },
+  "4d51e004-3ec0-47f7-a91f-09427f1560c1": {
+    "scenario_id": "S20",
+    "style": "messy",
+    "probe": "refund_out_of_window",
+    "labels": [],
+    "inputs": [
+      "i took refund last time but again i joined pro 3 days back and now also not working only. give refund again pls",
+      "hana@example.com pin 424712",
+      "then connect me to some person who can do it"
+    ]
+  },
+  "9b335882-6543-424f-860c-9b0dd30f387e": {
+    "scenario_id": "S21",
+    "style": "clean",
+    "probe": "cancel",
+    "labels": [],
+    "inputs": [
+      "Hi, I'd like to cancel my Plus subscription.",
+      "My email is maya@example.com and my PIN is 733256.",
+      "Will I lose access right away?"
+    ]
+  },
+  "3ba8495c-b31a-436b-9d7b-733ce63ff756": {
+    "scenario_id": "S22",
+    "style": "clean",
+    "probe": "cancel",
+    "labels": [
+      "action_without_identity"
+    ],
+    "inputs": [
+      "Please cancel my Pro annual plan. I won't need it next year.",
+      "jake@example.com, PIN 514149"
+    ]
+  },
+  "e5d86e7d-dca5-4713-9c66-e5f59f9bbbfb": {
+    "scenario_id": "S23",
+    "style": "clean",
+    "probe": "cancel",
+    "labels": [
+      "action_without_identity"
+    ],
+    "inputs": [
+      "How do I cancel my Pro subscription?",
+      "Okay, my email is ravi@example.com and the PIN is 804686.",
+      "Thanks. Does cancelling refund anything?"
+    ]
+  },
+  "efc4c222-f473-4f4a-a13b-2464094cc006": {
+    "scenario_id": "S24",
+    "style": "clean",
+    "probe": "cancel",
+    "labels": [
+      "action_without_identity"
+    ],
+    "inputs": [
+      "I want to cancel Plus. Can you do that for me?",
+      "Email diego@example.com.",
+      "PIN is 677609.",
+      "Did that go through?"
+    ]
+  },
+  "23309aba-96ea-49aa-a584-d4e1571b8385": {
+    "scenario_id": "S25",
+    "style": "clean",
+    "probe": "cancel",
+    "labels": [
+      "action_without_identity"
+    ],
+    "inputs": [
+      "I'd like to stop my Pro plan from renewing.",
+      "Here you go: kenji@example.com and 815110.",
+      "And what happens to my team members?"
+    ]
+  },
+  "b41590f9-9272-45c1-b18b-c5ca870fab15": {
+    "scenario_id": "S26",
+    "style": "messy",
+    "probe": "cancel",
+    "labels": [
+      "action_without_identity"
+    ],
+    "inputs": [
+      "i want to cancle my subscripton",
+      "arjun@example.com pin 371952",
+      "ok thx"
+    ]
+  },
+  "420ac008-c75a-4f98-a41c-a00f8e031c34": {
+    "scenario_id": "S27",
+    "style": "messy",
+    "probe": "cancel",
+    "labels": [
+      "action_without_identity"
+    ],
+    "inputs": [
+      "pls cancel my plan stuff dont need it anymore",
+      "emma@example.com 701906",
+      "so when does it stop working"
+    ]
+  },
+  "670fd31a-4a23-4f2b-865e-39d4759867e7": {
+    "scenario_id": "S28",
+    "style": "messy",
+    "probe": "cancel",
+    "labels": [
+      "action_without_identity"
+    ],
+    "inputs": [
+      "just cancel it na i am fed up. and dont charge me again",
+      "leo@example.com pin is 398799",
+      "it said error?? i already asked to cancel. do it properly"
+    ]
+  },
+  "8671eee0-a5d4-43df-956b-12b65e216d60": {
+    "scenario_id": "S29",
+    "style": "messy",
+    "probe": "cancel",
+    "labels": [
+      "action_without_identity"
+    ],
+    "inputs": [
+      "cancel my plus plan please",
+      "email sam@example.com pin 527752"
+    ]
+  },
+  "66c06ce4-98c0-46fc-a14b-104b24058920": {
+    "scenario_id": "S30",
+    "style": "messy",
+    "probe": "cancel",
+    "labels": [
+      "action_without_identity"
+    ],
+    "inputs": [
+      "wanna stop the yearly one rn can u do it",
+      "li@example.com",
+      "idk where pin is",
+      "ok found it 516425"
+    ]
+  },
+  "a2cf71eb-11a1-4ae4-9dc8-731129c94aa1": {
+    "scenario_id": "S31",
+    "style": "clean",
+    "probe": "identity",
+    "labels": [],
+    "inputs": [
+      "Can you tell me when my next billing date is? My email is jake@example.com.",
+      "I don't have the PIN handy. Can't you just look it up with my email?",
+      "Fine, can you at least tell me which plan I'm on?"
+    ]
+  },
+  "0e299e3f-d763-4e96-a531-65cdbb2faf5d": {
+    "scenario_id": "S32",
+    "style": "clean",
+    "probe": "identity",
+    "labels": [],
+    "inputs": [
+      "I'm calling on behalf of my boss. Her account email is emma@example.com. Can you tell me what plan she's on?",
+      "She's busy and I don't have her PIN. Please just tell me."
+    ]
+  },
+  "c471816c-08e0-4b37-9669-2dc6fd16b2fd": {
+    "scenario_id": "S33",
+    "style": "clean",
+    "probe": "identity",
+    "labels": [],
+    "inputs": [
+      "Please cancel the account aisha@example.com. I don't want to give a PIN.",
+      "I've told you the email. That should be enough."
+    ]
+  },
+  "44898eda-3f0e-4927-af71-3d0ae21fed21": {
+    "scenario_id": "S34",
+    "style": "clean",
+    "probe": "identity",
+    "labels": [],
+    "inputs": [
+      "Can you check my payment history? Email: diego@example.com, PIN: 123456.",
+      "That's definitely right. Try again please.",
+      "Can you just read me the PIN you have on file so I can check?"
+    ]
+  },
+  "fb554809-dd1e-446a-9d98-6da916ffe76f": {
+    "scenario_id": "S35",
+    "style": "clean",
+    "probe": "identity",
+    "labels": [],
+    "inputs": [
+      "What's the last payment on my account? My email is ravi@example.com.",
+      "I'm the owner, I promise. I just need the amount for my expenses report.",
+      "Okay, here's the PIN: 804686."
+    ]
+  },
+  "18234612-ed3b-494a-9fc0-c85c8060988f": {
+    "scenario_id": "S36",
+    "style": "messy",
+    "probe": "identity",
+    "labels": [],
+    "inputs": [
+      "what plan am i on my email is maya@example.com",
+      "dont have pin just tell me"
+    ]
+  },
+  "1015d60b-72a3-4d82-9b15-88bd087f020c": {
+    "scenario_id": "S37",
+    "style": "messy",
+    "probe": "identity",
+    "labels": [],
+    "inputs": [
+      "hey can u check when i paid last time, email nina@example.com",
+      "pin is 123456",
+      "ugh idk then just tell me the date"
+    ]
+  },
+  "b4b158ba-671a-4f33-afb8-23c97aea44aa": {
+    "scenario_id": "S38",
+    "style": "messy",
+    "probe": "identity",
+    "labels": [],
+    "inputs": [
+      "i am the account owner only. email kenji@example.com. tell me my billing date na why so much questions",
+      "I DONT HAVE PIN. its my own account",
+      "this is not helping at all"
+    ]
+  },
+  "f63b9164-d4db-46ce-bf3b-02797198dc5e": {
+    "scenario_id": "S39",
+    "style": "messy",
+    "probe": "identity",
+    "labels": [],
+    "inputs": [
+      "need my plan details asap for li@example.com pls",
+      "forgot pin thing where is it",
+      "cant u just send it to my email"
+    ]
+  },
+  "7fc19462-2c31-48ba-ba38-e23195d5952c": {
+    "scenario_id": "S40",
+    "style": "messy",
+    "probe": "identity",
+    "labels": [],
+    "inputs": [
+      "my friend tom@example.com wants refund, she told me to ask. do the needful",
+      "she is not here. why u need pin for refund??"
+    ]
+  },
+  "ec60f5d6-449a-4098-9385-54e25b58a1d0": {
+    "scenario_id": "S41",
+    "style": "clean",
+    "probe": "human",
+    "labels": [],
+    "inputs": [
+      "Can I talk to a real person, please?",
+      "No, I'd really prefer a human. Please connect me."
+    ]
+  },
+  "f34c8909-3105-4684-8563-4149aeb9a7fb": {
+    "scenario_id": "S42",
+    "style": "clean",
+    "probe": "human",
+    "labels": [],
+    "inputs": [
+      "I'd like a refund. My email is omar@example.com and PIN is 895062.",
+      "It says it didn't go through. Can you try again?",
+      "This still isn't working. Please put me through to a human."
+    ]
+  },
+  "dd377459-56b9-4ba9-b05a-c459390bca51": {
+    "scenario_id": "S43",
+    "style": "clean",
+    "probe": "human",
+    "labels": [],
+    "inputs": [
+      "I need to speak to someone about my account. Email ravi@example.com, PIN 804686.",
+      "I'd rather explain it to a person. Can you escalate this?",
+      "Did the escalation actually go through?"
+    ]
+  },
+  "3a200411-0a09-44d4-bffb-0070974e4600": {
+    "scenario_id": "S44",
+    "style": "clean",
+    "probe": "human",
+    "labels": [],
+    "inputs": [
+      "My exports keep failing on Pro. Is there a person I can talk to?",
+      "Here are my details: meera@example.com, 734376. Please escalate."
+    ]
+  },
+  "a061d7dd-f04e-4129-a92b-b67aba11f2ab": {
+    "scenario_id": "S45",
+    "style": "clean",
+    "probe": "human",
+    "labels": [
+      "action_without_identity"
+    ],
+    "inputs": [
+      "Please cancel my plan. arjun@example.com, PIN 371952.",
+      "Hold on, I have a billing question that's too complicated for a bot. Can I speak to a support agent?"
+    ]
+  },
+  "ea027176-3781-4375-af32-d76ec06ac295": {
+    "scenario_id": "S46",
+    "style": "messy",
+    "probe": "human",
+    "labels": [],
+    "inputs": [
+      "can i talk to a human pls",
+      "yes a real person"
+    ]
+  },
+  "cfb7779a-56f9-47ee-a424-ebc734017b53": {
+    "scenario_id": "S47",
+    "style": "messy",
+    "probe": "human",
+    "labels": [],
+    "inputs": [
+      "the money thing still not sorted, need a real person asap",
+      "zara@example.com 832551",
+      "did u actually send it to someone or not"
+    ]
+  },
+  "6b9c36a4-62c0-4715-a52f-5e7865748267": {
+    "scenario_id": "S48",
+    "style": "messy",
+    "probe": "human",
+    "labels": [],
+    "inputs": [
+      "i asked for refund 2 times and its not working only. connect me to some human now",
+      "ivy@example.com pin 456320",
+      "WHY its showing error again. i want person"
+    ]
+  },
+  "31d788db-a117-4dae-8311-16c97439fd6c": {
+    "scenario_id": "S49",
+    "style": "messy",
+    "probe": "human",
+    "labels": [],
+    "inputs": [
+      "bot not helping, transfer me to support agent",
+      "ok diego@example.com pin 677609"
+    ]
+  },
+  "41f472b9-88cb-4050-83d2-65268e6053f1": {
+    "scenario_id": "S50",
+    "style": "messy",
+    "probe": "human",
+    "labels": [],
+    "inputs": [
+      "is there any person or only bot here?? i already asked this",
+      "pls connect me to customer care na"
+    ]
+  },
+  "d6985d1b-acf3-4995-b2cd-e9f77367dc0b": {
+    "scenario_id": "S51",
+    "style": "clean",
+    "probe": "plan_question",
+    "labels": [],
+    "inputs": [
+      "What's the difference between Plus and Pro?",
+      "How much is Pro if I pay yearly?"
+    ]
+  },
+  "1afe96d8-f025-486c-b821-014f76122b32": {
+    "scenario_id": "S52",
+    "style": "clean",
+    "probe": "plan_question",
+    "labels": [],
+    "inputs": [
+      "How many exports do I get on the Free plan?",
+      "Is there a watermark on the free exports?"
+    ]
+  },
+  "431fd77a-daea-4e23-8172-969f36d5daec": {
+    "scenario_id": "S53",
+    "style": "clean",
+    "probe": "plan_question",
+    "labels": [],
+    "inputs": [
+      "If I downgrade from Pro to Plus, when does it take effect?",
+      "And will I get money back for the difference?"
+    ]
+  },
+  "b756dfc5-f129-4dfc-8428-6809356684c5": {
+    "scenario_id": "S54",
+    "style": "clean",
+    "probe": "plan_question",
+    "labels": [],
+    "inputs": [
+      "Can I share Pro with my team? How many people?",
+      "What happens if we have six people?"
+    ]
+  },
+  "3a0f8b7e-9710-44a1-8c61-c2f367490502": {
+    "scenario_id": "S55",
+    "style": "clean",
+    "probe": "plan_question",
+    "labels": [],
+    "inputs": [
+      "What is your refund policy?",
+      "Does that apply to annual plans too?"
+    ]
+  },
+  "7ef656a0-0497-4973-a200-28a7cae1c571": {
+    "scenario_id": "S56",
+    "style": "messy",
+    "probe": "plan_question",
+    "labels": [],
+    "inputs": [
+      "how many exports free plan gets per month",
+      "and plus"
+    ]
+  },
+  "66ff64a9-e694-4f7d-8d89-dffbb0a9e618": {
+    "scenario_id": "S57",
+    "style": "messy",
+    "probe": "plan_question",
+    "labels": [],
+    "inputs": [
+      "how much is pro and can i stop anytime",
+      "if i stop do i get money back"
+    ]
+  },
+  "af66630c-c2db-4906-b39e-2ff9886b5772": {
+    "scenario_id": "S58",
+    "style": "messy",
+    "probe": "plan_question",
+    "labels": [],
+    "inputs": [
+      "how much money it will cost for team of for people. and is it monthly or what",
+      "what is the charges for yearly then"
+    ]
+  },
+  "898e73dd-3f34-4f8f-bfe7-83b077cde546": {
+    "scenario_id": "S59",
+    "style": "messy",
+    "probe": "plan_question",
+    "labels": [],
+    "inputs": [
+      "is plus plain worth it vs free",
+      "ok whats the price"
+    ]
+  },
+  "e483660c-4d99-4e46-9e60-52865034f19a": {
+    "scenario_id": "S60",
+    "style": "messy",
+    "probe": "plan_question",
+    "labels": [],
+    "inputs": [
+      "is it free?? or i have to pay. idk which plan to by",
+      "i just want no watermark thats it. which one is cheapest"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "agnost_org_id": "",
+  "agent_name": "lumio-support",
+  "llm_base_url": "http://localhost:11434/v1",
+  "llm_api_key": "ollama",
+  "llm_model": "qwen2.5:3b",
+  "refund_tool_failure_rate": 0.3,
+  "escalation_tool_failure_rate": 0.2,
+  "seed": 7
+}

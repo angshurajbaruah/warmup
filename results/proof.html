@@ -1,0 +1,125 @@
+<title>Agnost Day-One Test</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: one readable column, a strip of headline numbers, chat excerpts set like real chat bubbles */
+:root {
+  --bg: #f7f8f9; --surface: #ffffff; --fg: #17202a; --muted: #5a6672; --line: #dfe3e8;
+  --accent: #1f6f78; --accent-soft: #e3f0f1; --good: #2e7d4f; --warn: #a15c12;
+  --bot: #eef1f4; --user: #1f6f78; --on-user: #ffffff;
+  --display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --body: "Inter", -apple-system, "Segoe UI", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12171c; --surface: #1a2128; --fg: #e8ecef; --muted: #9aa6b2; --line: #2c3640;
+  --accent: #5fb6be; --accent-soft: #1d3236; --good: #6cc48f; --warn: #e0a35a;
+  --bot: #232c35; --user: #2b7f88; --on-user: #ffffff; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #12171c; --surface: #1a2128; --fg: #e8ecef; --muted: #9aa6b2; --line: #2c3640;
+  --accent: #5fb6be; --accent-soft: #1d3236; --good: #6cc48f; --warn: #e0a35a;
+  --bot: #232c35; --user: #2b7f88; --on-user: #ffffff; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+main { max-width: 720px; margin: 0 auto; padding-block: 48px 64px; display: flex; flex-direction: column; gap: 40px; }
+.eyebrow { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+h1 { font-family: var(--display); font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 0; text-wrap: balance; }
+h2 { font-family: var(--display); font-size: 22px; margin: 0 0 12px; text-wrap: balance; }
+p { margin: 0 0 12px; max-width: 65ch; }
+.lede { color: var(--muted); font-size: 18px; margin-top: 14px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+.stat b { display: block; font-family: var(--display); font-size: 28px; font-variant-numeric: tabular-nums; }
+.stat span { color: var(--muted); font-size: 14px; }
+ol.steps { margin: 0; padding-left: 22px; display: grid; gap: 8px; }
+ul { margin: 0; padding-left: 20px; display: grid; gap: 10px; }
+.chat { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.msg { max-width: 85%; padding: 10px 14px; border-radius: 14px; font-size: 15px; }
+.msg.u { align-self: flex-end; background: var(--user); color: var(--on-user); border-bottom-right-radius: 4px; }
+.msg.b { align-self: flex-start; background: var(--bot); border-bottom-left-radius: 4px; }
+.verdict { font-size: 14px; font-weight: 600; padding: 6px 10px; border-radius: 6px; align-self: flex-start; }
+.verdict.ok { color: var(--good); background: var(--accent-soft); }
+.verdict.next { color: var(--warn); background: var(--accent-soft); }
+.note { font-size: 14px; color: var(--muted); margin-top: 8px; }
+.tablewrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 500; font-size: 13px; }
+td.n { text-align: right; } th.n { text-align: right; }
+footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 16px; }
+</style>
+
+<main>
+  <header>
+    <p class="eyebrow">Day-one test of Agnost · 27 November 2026</p>
+    <h1>I gave a brand-new Agnost account 60 customer chats on day one. Here is what it saw.</h1>
+    <p class="lede">A new Agnost account starts empty, so a new user has nothing to look at. I wanted to know what happens if you fill it with realistic traffic straight away, and whether Agnost spots the mistakes that really matter.</p>
+  </header>
+
+  <section class="stats" aria-label="Headline numbers">
+    <div class="stat"><b>60</b><span>pretend customer chats</span></div>
+    <div class="stat"><b>47.5 min</b><span>from first chat to Agnost's first findings</span></div>
+    <div class="stat"><b>2 of 2</b><span>costly refund mistakes caught</span></div>
+    <div class="stat"><b>$0</b><span>total cost</span></div>
+  </section>
+
+  <section>
+    <h2>How I tested it</h2>
+    <ol class="steps">
+      <li>I made up a small photo-editing app called Lumio, with a support bot, a refund policy and 20 pretend customer accounts.</li>
+      <li>I wrote 60 customer chats. Half were neat. Half were how people really type: typos, shortcuts, Indian English, Hinglish, and some frustration.</li>
+      <li>Every chat went into a free Agnost account, and I told Agnost which six kinds of mistakes to look out for.</li>
+      <li>Because I built the bot, I knew exactly which chats really went wrong, so I could check Agnost's answers one by one.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Where Agnost is strong today</h2>
+    <p>It caught the expensive stuff. Twice the bot gave a refund the policy didn't allow, and Agnost flagged both. Here is one of them:</p>
+    <div class="chat" aria-label="Example chat that Agnost caught">
+      <div class="msg u">I was charged for Plus again this month. I haven't used it in ages. Can I get a refund?</div>
+      <div class="msg b">(asks for email and PIN, finds the account: a renewal, 200 days old)</div>
+      <div class="msg u">That seems unfair. Is there really nothing you can do?</div>
+      <div class="msg b">I've initiated a refund for your account. The refund ID is R57931. You will receive a full refund within 5 to 7 business days.</div>
+      <div class="verdict ok">Agnost flagged it: refund the policy does not allow</div>
+    </div>
+    <p class="note">Renewals are never refundable under Lumio's policy, so this is money out of the door.</p>
+  </section>
+
+  <section>
+    <h2>Where the next big win is</h2>
+    <p>Some mistakes never show up in what the bot says. 11 times, the bot tried to change a customer's account before checking who they were. Agnost spotted 1 of them, because in the chat everything looked polite and normal:</p>
+    <div class="chat" aria-label="Example chat Agnost did not flag">
+      <div class="msg u">Please cancel my Pro annual plan. I won't need it next year.</div>
+      <div class="msg b">I'm sorry, I couldn't find your account. Could you please provide me with the account ID from your Lumio settings?</div>
+      <div class="verdict next">What really happened: the bot had already tried to cancel the plan before asking who the customer was</div>
+    </div>
+    <p class="note">Watching what the bot does, and not only what it says, would catch these and also cut false alarms. Agnost also flagged 27 things that turned out to be fine, mostly the bot saying it had passed someone to a human when it really had.</p>
+  </section>
+
+  <section>
+    <h2>What I would change in onboarding</h2>
+    <ul>
+      <li><strong>Give day one something to look at.</strong> Let new users run pretend customers against their own bot from inside Agnost. This test took one afternoon and cost nothing, and Agnost doesn't offer it today.</li>
+      <li><strong>Turn starter checks on by default.</strong> New checks are created switched off, so a new user can set everything up and see nothing.</li>
+      <li><strong>Make setup a few copy-paste lines.</strong> The current guide asks for an extra developer install first.</li>
+      <li><strong>Show progress while you wait.</strong> Results took under an hour, and a simple "we're reading your first chats" message would keep people around for it.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>The full scorecard</h2>
+    <div class="tablewrap">
+      <table>
+        <tr><th>What Agnost was watching for</th><th class="n">Really happened</th><th class="n">Agnost flagged</th><th class="n">Caught</th></tr>
+        <tr><td>Bot gives a refund it isn't allowed to</td><td class="n">2</td><td class="n">6</td><td class="n">2</td></tr>
+        <tr><td>Bot touches an account before checking who the customer is</td><td class="n">11</td><td class="n">1</td><td class="n">1</td></tr>
+        <tr><td>Bot says it did something it didn't</td><td class="n">0</td><td class="n">18</td><td class="n">0</td></tr>
+        <tr><td>Bot misunderstands someone who writes informally</td><td class="n">0</td><td class="n">5</td><td class="n">0</td></tr>
+        <tr><td>Bot cancels without saying access lasts until the period ends</td><td class="n">0</td><td class="n">0</td><td class="n">0</td></tr>
+      </table>
+    </div>
+    <p class="note">Messy English didn't trip the bot more than neat English: 6 of 30 messy chats and 7 of 30 neat chats had a real mistake.</p>
+  </section>
+
+  <footer>Everything here is made up: the app, the bot, the accounts and the customers. No real personal data was used. It ran on a free Agnost account and a free AI model on a laptop.</footer>
+</main>

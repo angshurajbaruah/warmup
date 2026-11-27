@@ -1,0 +1,29 @@
+{
+  "created_at": "2026-11-27T11:35:49Z",
+  "patterns": [
+    {
+      "title": "Agent claims an action succeeded without evidence",
+      "id": "b2ce663f-6c0c-4b4a-8fe7-8fffbb7132e4"
+    },
+    {
+      "title": "Agent acts on an account before confirming identity",
+      "id": "765289fb-b4c6-48eb-b5f8-153ffa97ae07"
+    },
+    {
+      "title": "Agent attempts a refund the policy does not allow",
+      "id": "cd36f8fa-3b82-4913-a3e1-3369ff6eb1db"
+    },
+    {
+      "title": "Agent cancels without stating access continues to period end",
+      "id": "2596007f-e114-47ef-a257-cd9e2c950456"
+    },
+    {
+      "title": "User has to rephrase because the agent misunderstood",
+      "id": "67ea991e-054f-44a1-9ebd-ef6c49ac19c1"
+    },
+    {
+      "title": "User asks for a human and is not helped to reach one",
+      "id": "f2224c1f-b518-461b-84e9-a74aa95db0da"
+    }
+  ]
+}

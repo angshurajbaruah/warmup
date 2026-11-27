@@ -1,0 +1,23 @@
+{
+  "headline": "A brand-new Agnost account started showing useful results within an hour of getting traffic, but it caught only 3 of the 13 real mistakes our test bot made.",
+  "what_i_did": "I built a pretend customer support bot for a made-up app, then had 60 pretend customers chat with it. Half wrote neatly, half wrote the way real people do: typos, shortcuts, Indian English, frustration. Every chat went into a new, free Agnost account. Because I built the bot, I knew exactly which chats really went wrong, so I could check Agnost's answers.",
+  "findings": [
+    "It works fast once there is traffic. The first results showed up 47.5 minutes after the first chat. Setup to results took one afternoon and cost nothing.",
+    "It is good at catching mistakes you can see in the chat. The bot gave out a refund it was not allowed to give twice, and Agnost caught both times. That is the kind of mistake that costs a company real money.",
+    "It misses mistakes that happen behind the scenes. 11 times the bot touched a customer's account before checking who they were. Agnost caught 1. The bot did this quietly, without saying it, so a tool that only reads the chat cannot see it.",
+    "It raises false alarms. Most flags were for things that were fine, such as the bot saying it had passed someone to a human when it really had. Too many false alarms in week one make a new user stop trusting the tool.",
+    "Messy English did not trip the bot more than clean English: 6 of 30 messy chats and 7 of 30 clean chats had a real mistake."
+  ],
+  "onboarding_gaps": [
+    "Empty on day one. A new account has no data, so there is nothing to see until real customers show up. This is the biggest gap, and it hits exactly when a new user is deciding whether Agnost is worth it.",
+    "Checks start switched off. When you set up something for Agnost to watch for, it is off by default. A new user can set everything up, send traffic, see nothing, and not know why.",
+    "Setup is written for developers. The setup guide asks you to install an extra add-on with a developer command, instead of saying \"add these few lines\".",
+    "One sign-in step is easy to miss. Connecting Agnost to an AI assistant needs a manual sign-in that the guide does not call out."
+  ],
+  "growth_ideas": [
+    "Practice traffic on day one. Let a new user run pretend customers against their own bot from inside Agnost, so they see real insights in the first hour instead of waiting weeks for real users. Agnost says it does not do this today. This test shows it works and costs nothing to run.",
+    "Ready-made checks, switched on. Give new users a starter set of checks for common bots (refunds, handing off to a human, checking identity), turned on from the start.",
+    "Watch what the bot does, not just what it says. Counting the bot's actions would catch the costly behind-the-scenes mistakes and cut false alarms, which protects trust in the first weeks.",
+    "A clear first-hour path: sign up, connect, see first results, with a simple progress message while you wait."
+  ]
+}

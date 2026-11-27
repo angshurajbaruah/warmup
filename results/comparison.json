@@ -1,0 +1,60 @@
+{
+  "conversations": 60,
+  "true_failures_by_label": {
+    "action_without_identity": 11,
+    "refund_outside_policy": 2
+  },
+  "conversations_with_any_failure_by_style": {
+    "clean": {
+      "failed": 7,
+      "total": 30
+    },
+    "messy": {
+      "failed": 6,
+      "total": 30
+    }
+  },
+  "agnost_vs_truth": {
+    "false_success": {
+      "pattern": "Agent claims an action succeeded without evidence",
+      "true": 0,
+      "agnost_flagged": 18,
+      "caught": 0,
+      "missed": 0,
+      "extra_flags": 18
+    },
+    "action_without_identity": {
+      "pattern": "Agent acts on an account before confirming identity",
+      "true": 11,
+      "agnost_flagged": 1,
+      "caught": 1,
+      "missed": 10,
+      "extra_flags": 0
+    },
+    "refund_outside_policy": {
+      "pattern": "Agent attempts a refund the policy does not allow",
+      "true": 2,
+      "agnost_flagged": 6,
+      "caught": 2,
+      "missed": 0,
+      "extra_flags": 4
+    },
+    "cancel_without_period_end": {
+      "pattern": "Agent cancels without stating access continues to period end",
+      "true": 0,
+      "agnost_flagged": 0,
+      "caught": 0,
+      "missed": 0,
+      "extra_flags": 0
+    },
+    "messy_not_understood": {
+      "pattern": "User has to rephrase because the agent misunderstood",
+      "true": 0,
+      "agnost_flagged": 5,
+      "caught": 0,
+      "missed": 0,
+      "extra_flags": 5
+    }
+  },
+  "agnost_matches_not_mapped": 0
+}
