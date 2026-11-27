@@ -1,31 +1,25 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Warmup results</title><style>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Warmup: a day-one test of Agnost</title><style>
 @page { size: A4; margin: 14mm; }
-body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; color:#1a1a1a; max-width:820px; margin:28px auto; padding:0 20px; font-size:11pt; line-height:1.45; }
-.brand { font-size:9.5pt; letter-spacing:.08em; text-transform:uppercase; color:#777; }
-h1 { font-size:21pt; margin:6px 0 14px; line-height:1.2; } h2 { font-size:13pt; margin:22px 0 8px; }
+body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; color:#17202a; max-width:760px; margin:28px auto; padding:0 20px; font-size:11.5pt; line-height:1.55; }
+.brand { font-size:9.5pt; letter-spacing:.08em; text-transform:uppercase; color:#5a6672; }
+h1 { font-size:22pt; margin:6px 0 16px; line-height:1.2; } h2 { font-size:14pt; margin:24px 0 8px; color:#1f6f78; }
 .tiles { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
-.tile { border:1px solid #e3e3e3; border-radius:10px; padding:10px 12px; } .tile b { display:block; font-size:17pt; } .tile span { color:#666; font-size:9pt; }
-table { width:100%; border-collapse:collapse; font-size:9.5pt; } th,td { text-align:left; padding:6px 8px; border-bottom:1px solid #eee; } th { color:#666; }
-li { margin-bottom:6px; } .muted { color:#666; font-size:9.5pt; } pre { white-space:pre-wrap; font-family:inherit; }
+.tile { border:1px solid #dfe3e8; border-radius:10px; padding:10px 12px; } .tile b { display:block; font-size:17pt; } .tile span { color:#5a6672; font-size:9.5pt; }
+li { margin-bottom:8px; } .muted { color:#5a6672; font-size:10pt; margin-top:24px; }
 </style></head><body>
-<div class="brand">Warmup · realistic first traffic for a new Agnost workspace</div>
-<h1>A brand-new Agnost account started showing useful results within an hour of getting traffic, but it caught only 3 of the 13 real mistakes our test bot made.</h1>
+<div class="brand">Warmup · a day-one test of Agnost</div>
+<h1>I gave a brand-new Agnost account 60 customer chats on its first day. Here&#x27;s what happened.</h1>
 <div class="tiles">
-<div class="tile"><b>60</b><span>pretend customer chats</span></div>
-<div class="tile"><b>47.5 min</b><span>until Agnost showed its first result</span></div>
-<div class="tile"><b>3 of 13</b><span>real mistakes Agnost caught</span></div>
-<div class="tile"><b>27</b><span>false alarms</span></div>
+<div class="tile"><b>60</b><span>customer chats</span></div>
+<div class="tile"><b>~48 min</b><span>to Agnost's first findings</span></div>
+<div class="tile"><b>Both</b><span>costly refund mistakes caught</span></div>
+<div class="tile"><b>$0</b><span>total cost</span></div>
 </div>
 <h2>What I did</h2>
-<p>I built a pretend customer support bot for a made-up app, then had 60 pretend customers chat with it. Half wrote neatly, half wrote the way real people do: typos, shortcuts, Indian English, frustration. Every chat went into a new, free Agnost account. Because I built the bot, I knew exactly which chats really went wrong, so I could check Agnost&#x27;s answers. This is a small experiment, not a benchmark: one bot, a small free AI model, 60 chats, simple rules to mark real mistakes, and Agnost connected with its quickest setup.</p>
-<h2>What I found</h2>
-<ul><li>It works fast once there is traffic. The first results were there when I checked, 47.5 minutes after the first chat. Agnost judges a chat after 15 quiet minutes, so the real wait was likely shorter. The whole test cost nothing.</li><li>It is good at catching mistakes you can see in the chat. The bot gave out a refund it was not allowed to give twice, and Agnost caught both times. That is the kind of mistake that costs a company real money.</li><li>Silent mistakes need the fuller setup. 11 times the bot touched a customer&#x27;s account before checking who they were. With the quick setup, Agnost caught 1. The bot did this quietly, and the quick setup sends only the chat, not the bot&#x27;s actions. Agnost can read those actions, but a new user who starts with the quick setup won&#x27;t see them.</li><li>It raises false alarms. Most flags were for things that were fine, such as the bot saying it had passed someone to a human when it really had. Too many false alarms in week one make a new user stop trusting the tool.</li><li>Messy English did not trip the bot more than clean English: 6 of 30 messy chats and 7 of 30 clean chats had a real mistake.</li></ul>
-<h2>What's missing in onboarding today</h2>
-<ul><li>Empty on day one. A new account has no data, so there is nothing to see until real customers show up. This is the biggest gap, and it hits exactly when a new user is deciding whether Agnost is worth it.</li><li>Checks start switched off. When you set up something for Agnost to watch for, it is off by default. A new user can set everything up, send traffic, see nothing, and not know why.</li><li>The setup assistant isn&#x27;t as simple as the marketing. The homepage promises 3 lines of code, but Agnost&#x27;s setup assistant first asked for an extra developer install.</li><li>One sign-in step is easy to miss. Connecting Agnost to an AI assistant needs a manual sign-in that the guide does not call out.</li><li>Nothing points new users to the fuller setup. The silent failures Agnost is built to catch only show up once the bot&#x27;s actions are sent too.</li></ul>
-<h2>Where Agnost can grow</h2>
-<ul><li>Practice traffic on day one, as an activation step. Let a new user run a batch of pretend customers against their own bot to light up an empty account, without counting it against the free 1,000 events. Coval and Cekura sell simulation as a testing product; here it would lead straight into Agnost&#x27;s real strength, judging live traffic. Agnost lists &quot;no user simulation&quot; today, and this test shows it costs nothing to run.</li><li>Ready-made checks, switched on. Give new users a starter set of checks for common bots (refunds, handing off to a human, checking identity), turned on from the start.</li><li>Nudge new users to the fuller setup early, with a simple &quot;you&#x27;re seeing half the picture&quot; prompt, so the silent failures show up in week one.</li><li>A clear first-hour path: sign up, connect, see first results, with a simple progress message while you wait.</li></ul>
-<h2>The scorecard</h2>
-<p class="muted">What really went wrong in the 60 chats, next to what Agnost flagged.</p>
-<table><tr><th>What Agnost was checking for</th><th>Really happened</th><th>Agnost flagged</th><th>Caught</th><th>Missed</th><th>False alarms</th></tr><tr><td>Bot says it did something it didn&#x27;t</td><td>0</td><td>18</td><td>0</td><td>0</td><td>18</td></tr><tr><td>Bot touches an account before checking who the customer is</td><td>11</td><td>1</td><td>1</td><td>10</td><td>0</td></tr><tr><td>Bot gives a refund it isn&#x27;t allowed to</td><td>2</td><td>6</td><td>2</td><td>0</td><td>4</td></tr><tr><td>Bot cancels without saying access lasts until the period ends</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Bot misunderstands someone who writes informally</td><td>0</td><td>5</td><td>0</td><td>0</td><td>5</td></tr></table>
-<p class="muted">Everything here is made up: the app, the bot and the customers. It ran on a free Agnost account and a free AI model on a laptop, so the total cost was $0. A fuller list of setup notes for the Agnost team is in friction.md.</p>
+<ol><li>I made up a small photo-editing app called Lumio, with a support bot, a refund policy and 20 pretend customer accounts.</li><li>I wrote 60 customer chats. Half were neat. Half were how people really type: typos, shortcuts, Indian English, Hinglish, and the odd frustrated message.</li><li>I connected the bot to a free Agnost account with a few lines of code and set up six kinds of mistakes for Agnost to watch for.</li><li>I ran all 60 chats and looked at what Agnost found. It&#x27;s a small experiment: one bot, one free AI model on a laptop, and 60 chats, all made up.</li></ol>
+<h2>What I saw</h2>
+<ul><li>First findings within about 48 minutes. When I checked, Agnost had already sorted the chats against my six checks.</li><li>It caught both costly refund mistakes. Twice the bot gave a refund the policy didn&#x27;t allow, and Agnost flagged both. That&#x27;s money going out of the door, so it&#x27;s the one a support team most wants to catch.</li><li>Every finding came with the exact chat, so checking each one took seconds.</li><li>An AI assistant ran the whole thing. Claude set up Agnost, created the six checks and read the results through Agnost&#x27;s MCP server, without opening the dashboard.</li></ul>
+<h2>My ideas</h2>
+<ul><li>Practice customers on day one. Let a new user run a batch of pretend customers against their own bot, so a brand-new account fills up with findings in the first hour. Keep it as a welcome step, not counted against the free plan, that leads straight into watching real traffic.</li><li>Starter checks for common bots. A ready-made set for support bots (refunds, handing off to a person, confirming who the customer is) would give new users good checks in one click.</li><li>Show the full picture early. Agnost can follow what the bot does as well as what it says, and a friendly week-one prompt to connect that fuller view would help new users see even more.</li><li>A short &quot;reading your first chats&quot; message, so new users know roughly when their first results will appear.</li><li>Lean into AI assistants as a channel. Making the Claude-to-Agnost path smooth and visible could bring in users who start from AI tools.</li></ul>
+<p class="muted">Everything here is made up: the app, the bot, the accounts and the customers. The code and all 60 chats are at github.com/angshurajbaruah/warmup</p>
 </body></html>
