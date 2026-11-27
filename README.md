@@ -1,6 +1,6 @@
 # Warmup
 
-A small, hands-on test of what a brand-new Agnost account looks like when it gets a full day of customer conversations on day one.
+A small, hands-on test of what a brand-new Agnost account looks like when it gets a batch of real-looking customer conversations on day one.
 
 ## What I did
 

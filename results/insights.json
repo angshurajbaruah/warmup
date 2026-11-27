@@ -10,7 +10,7 @@
     "First findings within about 48 minutes. When I checked, Agnost had already sorted the chats against my six checks.",
     "It caught both costly refund mistakes. Twice the bot gave a refund the policy didn't allow, and Agnost flagged both. That's money going out of the door, so it's the one a support team most wants to catch.",
     "Every finding came with the exact chat, so checking each one took seconds.",
-    "An AI assistant ran the whole thing. Claude set up Agnost, created the six checks and read the results through Agnost's MCP server, without opening the dashboard."
+    "An AI assistant ran the whole thing. Claude set up Agnost, created the six checks and read the results through Agnost's MCP server. I didn't need the dashboard for any of it."
   ],
   "ideas": [
     "Practice customers on day one. Let a new user run a batch of pretend customers against their own bot, so a brand-new account fills up with findings in the first hour. Keep it as a welcome step, not counted against the free plan, that leads straight into watching real traffic.",
