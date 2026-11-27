@@ -57,7 +57,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
 
   <section class="stats" aria-label="Headline numbers">
     <div class="stat"><b>60</b><span>pretend customer chats</span></div>
-    <div class="stat"><b>47.5 min</b><span>from first chat to Agnost's first findings</span></div>
+    <div class="stat"><b>Under 48 min</b><span>from first chat to Agnost's first findings</span></div>
     <div class="stat"><b>2 of 2</b><span>costly refund mistakes caught</span></div>
     <div class="stat"><b>$0</b><span>total cost</span></div>
   </section>
@@ -70,6 +70,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
       <li>Every chat went into a free Agnost account, and I told Agnost which six kinds of mistakes to look out for.</li>
       <li>Because I built the bot, I knew exactly which chats really went wrong, so I could check Agnost's answers one by one.</li>
     </ol>
+    <p class="note">This is a small experiment, not a benchmark: one bot, a small free AI model, 60 chats, and simple rules to mark what really went wrong. I connected Agnost with its quickest setup, the few lines of code a new user would try first. Agnost judges a chat once it has been quiet for 15 minutes, and I only checked once, so the real wait was likely shorter than 48 minutes.</p>
   </section>
 
   <section>
@@ -87,22 +88,23 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
 
   <section>
     <h2>Where the next big win is</h2>
-    <p>Some mistakes never show up in what the bot says. 11 times, the bot tried to change a customer's account before checking who they were. Agnost spotted 1 of them, because in the chat everything looked polite and normal:</p>
+    <p>Agnost's promise is catching silent failures, and this test had plenty. 11 times, the bot tried to change a customer's account before checking who they were. With the quick setup, Agnost spotted 1 of them, because in the chat everything looked polite and normal:</p>
     <div class="chat" aria-label="Example chat Agnost did not flag">
       <div class="msg u">Please cancel my Pro annual plan. I won't need it next year.</div>
       <div class="msg b">I'm sorry, I couldn't find your account. Could you please provide me with the account ID from your Lumio settings?</div>
       <div class="verdict next">What really happened: the bot had already tried to cancel the plan before asking who the customer was</div>
     </div>
-    <p class="note">Watching what the bot does, and not only what it says, would catch these and also cut false alarms. Agnost also flagged 27 things that turned out to be fine, mostly the bot saying it had passed someone to a human when it really had.</p>
+    <p class="note">Agnost can also read the full record of what an agent does (its tool calls), which is where these mistakes live. The quick setup doesn't send that record, so a new user who starts there won't see the failures Agnost is built to catch. Onboarding that nudges people to the fuller setup would close this gap and also cut false alarms: Agnost flagged 27 things that turned out to be fine, mostly the bot saying it had passed someone to a human when it really had.</p>
   </section>
 
   <section>
     <h2>What I would change in onboarding</h2>
     <ul>
-      <li><strong>Give day one something to look at.</strong> Let new users run pretend customers against their own bot from inside Agnost. This test took one afternoon and cost nothing, and Agnost doesn't offer it today.</li>
+      <li><strong>Give day one something to look at.</strong> Let new users run a batch of pretend customers against their own bot, purely to light up an empty account, and don't count those chats against the free 1,000 events. Tools like Coval and Cekura sell simulation as a testing product. Here it would be an activation step that leads into Agnost's real strength, judging live traffic. This test took one afternoon and cost nothing.</li>
       <li><strong>Turn starter checks on by default.</strong> New checks are created switched off, so a new user can set everything up and see nothing.</li>
-      <li><strong>Make setup a few copy-paste lines.</strong> The current guide asks for an extra developer install first.</li>
-      <li><strong>Show progress while you wait.</strong> Results took under an hour, and a simple "we're reading your first chats" message would keep people around for it.</li>
+      <li><strong>Guide people to the fuller setup early.</strong> The quick setup gets data flowing, but the silent failures only show up once the bot's actions are sent too. A short "you're seeing half the picture" prompt would help.</li>
+      <li><strong>Keep the setup assistant as simple as the marketing.</strong> The homepage promises 3 lines of code, but Agnost's setup assistant first asked for an extra developer install.</li>
+      <li><strong>Show progress while you wait.</strong> A simple "we're reading your first chats, about 15 minutes" message would keep people around for the first result.</li>
     </ul>
   </section>
 
